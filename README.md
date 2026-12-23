@@ -2,7 +2,7 @@
 
 Uma skill agnóstica de marca para agentes de IA (**Claude Code, Codex, Antigravity** e outros compatíveis com `SKILL.md`) transformarem uma ideia bruta, nota ou link em:
 
-- **Estrutura pronta de carrossel de 6 slides (4:5 — 1080×1350)** com manchete, corpo enxuto, direção visual e legenda.
+- **Estrutura pronta de carrossel (4:5 — 1080×1350), com quantos slides tu quiser**, com manchete, corpo enxuto, direção visual e legenda.
 - **Roteiro de vídeo curto vertical (30–45s — Reels, Shorts, TikTok)** com tempo por bloco, fala natural, texto de apoio na tela e direção visual.
 
 Sem enrolação, sem promessa inventada e com foco em **uma ideia por slide/beat** para funcionar de verdade na leitura do celular.
@@ -21,8 +21,21 @@ Cola no teu agente:
 git clone https://github.com/b0r1sOm4g0/skill-carousel-video.git
 ```
 
+### Quantos slides?
+
+Tu escolhe no pedido:
+
+| Tu pede | A skill entrega |
+| :-- | :-- |
+| *"com 7 slides"* | Exatamente 7 |
+| *"entre 5 e 10 slides"* | O menor número dentro da faixa que comporta o conteúdo, e diz por quê |
+| Nada | Ela escolhe entre 5 e 10 |
+
+Se o material for pouco pro número que tu pediu, ela avisa logo no começo, sugere um número menor e diz quais slides completou por conta própria. Resultado, case ou preço teu ela não inventa: fica marcado pra tu preencher.
+
 ### Exemplos de prompt
-- *"Use `skill-carousel-video` para transformar esta nota em um carrossel de 6 slides para Instagram. Público: donos de clínicas. Tom: direto, usando 'tu'. CTA: comentar CHECKLIST."*
+- *"Use `skill-carousel-video` para transformar esta nota em um carrossel com 7 slides para Instagram. Público: donos de clínicas. Tom: direto, usando 'tu'. CTA: comentar CHECKLIST."*
+- *"Use `skill-carousel-video` para montar um carrossel entre 5 e 10 slides sobre este artigo: `<link>`."*
 - *"Use `skill-carousel-video` para criar um roteiro de 35 segundos explicando como automatizar relatórios semanais com IA, sem inventar números."*
 
 ---
@@ -30,7 +43,7 @@ git clone https://github.com/b0r1sOm4g0/skill-carousel-video.git
 ## Arquivos do repositório
 
 - [`SKILL.md`](SKILL.md) — instruções completas da skill.
-- [`examples/exemplo-carrossel-6-slides.md`](examples/exemplo-carrossel-6-slides.md) — exemplo ilustrativo de saída para carrossel.
+- [`examples/exemplo-carrossel-6-slides.md`](examples/exemplo-carrossel-6-slides.md) — exemplo ilustrativo de saída para carrossel (aqui com 6 slides).
 - [`examples/exemplo-roteiro-video-40s.md`](examples/exemplo-roteiro-video-40s.md) — exemplo ilustrativo de saída para vídeo curto.
 - [`LICENSE`](LICENSE) — licença MIT.
 

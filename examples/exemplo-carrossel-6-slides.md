@@ -1,6 +1,6 @@
 # Exemplo ilustrativo — Carrossel de 6 slides (4:5)
 
-> **Nota:** exemplo fictício apenas para demonstrar o formato de saída da skill. Substitua pelos seus dados, prints e CTA reais.
+> **Nota:** exemplo fictício apenas para demonstrar o formato de saída da skill. Substitua pelos seus dados, prints e CTA reais. Este tem 6 slides, mas a skill aceita qualquer número ou faixa.
 
 - **Tema:** Como revisar contratos/propostas com IA sem enviar dados sensíveis sem controle
 - **Público:** pequenos empresários e freelancers
