@@ -134,6 +134,6 @@ Usa só a rede Solana: por outra rede, o valor pode se perder.
 
 **Brand-agnostic, MIT-licensed agent skill** for **Claude Code, Codex, Antigravity, Cursor**, and any `SKILL.md`-compatible agent. Turns a raw idea, note, or source link into a **4:5 carousel** (exact slide count or range, one idea per slide, mobile-readable copy, visual cues, caption, review note) and/or a **30–45s vertical video script** (timed beat table with spoken lines, on-screen text, and visual cues) — with strict anti-fabrication rules (`[PREENCHER COM DADO REAL]` placeholders instead of invented stats).
 
-- 🌐 Landing page (EN / PT-BR): [skill-carousel-video.jonashm.com/en/](https://skill-carousel-video.jonashm.com/en/)
+- 🌐 Landing page: [PT](https://skill-carousel-video.jonashm.com/pt/) · [EN](https://skill-carousel-video.jonashm.com/en/) · [ES](https://skill-carousel-video.jonashm.com/es/)
 - 🤝 Contributions & new examples welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) or [open an issue](https://github.com/b0r1sOm4g0/skill-carousel-video/issues).
 - ⭐ If this saved you writing time, please **star the repo**!
