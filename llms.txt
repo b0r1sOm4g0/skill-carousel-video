@@ -1,0 +1,26 @@
+# Skill Carousel Video
+
+> Free, open-source (MIT) SKILL.md for AI agents that turns a raw idea, note or link into a 4:5 carousel structure with any number of slides, or a 30-45 second vertical video script. Made by Jonas Melo.
+
+- Works with Claude Code, Codex, Antigravity, Cursor and other agents that read SKILL.md files. No dependencies and no API key of its own.
+- It writes the structure and script (headline, body, visual direction, caption, timed beats). It does not generate images or edit video.
+- Slide count: exact number, range or automatic (5 to 10).
+- Carousels target Instagram and LinkedIn (1080x1350); video scripts target Reels, Shorts and TikTok.
+- Brand-agnostic; output in Portuguese, English or Spanish.
+- It never invents metrics, results or quotes: missing facts are marked as placeholders to fill in.
+
+## Pages
+
+- [English](https://skill-carousel-video.jonashm.com/en/)
+- [Português](https://skill-carousel-video.jonashm.com/pt/)
+- [Español](https://skill-carousel-video.jonashm.com/es/)
+
+## Source
+
+- [GitHub repository](https://github.com/b0r1sOm4g0/skill-carousel-video)
+- [README](https://raw.githubusercontent.com/b0r1sOm4g0/skill-carousel-video/main/README.md)
+- [SKILL.md](https://raw.githubusercontent.com/b0r1sOm4g0/skill-carousel-video/main/SKILL.md): the skill itself
+
+## Author
+
+- [Jonas Melo](https://jonashm.com/en)
