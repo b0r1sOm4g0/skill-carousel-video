@@ -105,11 +105,14 @@ Se essa skill te ajudou a sair do rascunho pro carrossel ou roteiro pronto sem p
 
 ## ☕ Apoie o projeto
 
-O **Skill Carousel Video** é 100% gratuito e código aberto (MIT). Se ele te poupou horas de roteiro, tu pode contribuir com qualquer valor via **Pix**:
+O **Skill Carousel Video** é 100% gratuito e código aberto (MIT). Se ele te poupou horas de roteiro, tu pode contribuir com qualquer valor via **Pix** ou **USDT**:
 
-**Chave Pix:** `pix@jonashm.com`
-
-<img src="assets/pix-qr.png" alt="QR code do Pix — pix@jonashm.com" width="196">
+<table>
+  <tr>
+    <td align="center"><strong>Pix</strong><br><br><img src="assets/pix-qr.png" alt="QR code do Pix — pix@jonashm.com" width="180"><br><br><code>pix@jonashm.com</code></td>
+    <td align="center"><strong>USDT · rede Solana</strong><br><br><img src="assets/usdt-solana-qr.png" alt="QR code do endereço USDT na rede Solana" width="180"><br><br><code>8oxbot…zzFgUe</code></td>
+  </tr>
+</table>
 
 **Pix copia e cola:**
 ```text
